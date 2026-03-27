@@ -1,0 +1,698 @@
+{
+  "openapi": "3.0.1",
+  "info": {
+    "title": "Api_DashClientes",
+    "version": "1.0"
+  },
+  "paths": {
+    "/api/ControladorCbTrafico": {
+      "get": {
+        "tags": [
+          "ControladorCbTrafico"
+        ],
+        "parameters": [
+          {
+            "name": "cveCliente",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CbTrafico"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CbTrafico"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/CbTrafico"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ControladorCbTrafico/obtener-documentos/{referencia}": {
+      "get": {
+        "tags": [
+          "ControladorCbTrafico"
+        ],
+        "parameters": [
+          {
+            "name": "referencia",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK",
+            "content": {
+              "text/plain": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DocumentoReferencia"
+                  }
+                }
+              },
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DocumentoReferencia"
+                  }
+                }
+              },
+              "text/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/DocumentoReferencia"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/api/ControladorCbTrafico/descargar-archivo": {
+      "get": {
+        "tags": [
+          "ControladorCbTrafico"
+        ],
+        "parameters": [
+          {
+            "name": "referencia",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          },
+          {
+            "name": "nombreArchivo",
+            "in": "query",
+            "schema": {
+              "type": "string"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "OK"
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "CbTrafico": {
+        "type": "object",
+        "properties": {
+          "sCveTrafico": {
+            "type": "string",
+            "nullable": true
+          },
+          "eTipoReferencia": {
+            "type": "string",
+            "nullable": true
+          },
+          "ePedimentoConsolidado": {
+            "type": "string",
+            "nullable": true
+          },
+          "iCveEmbarque": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "iConsecutivoOficina": {
+            "type": "integer",
+            "format": "int32"
+          },
+          "sCveTransportistaAmericano": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveTransportistaMexicano": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveTransfer": {
+            "type": "string",
+            "nullable": true
+          },
+          "eTipoOperacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCvePlanta": {
+            "type": "string",
+            "nullable": true
+          },
+          "eTipoCarga": {
+            "type": "string",
+            "nullable": true
+          },
+          "iTemperaturaF": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "eCantidadDiesel": {
+            "type": "string",
+            "nullable": true
+          },
+          "eConsolidado": {
+            "type": "string",
+            "nullable": true
+          },
+          "bInBond": {
+            "type": "string",
+            "nullable": true
+          },
+          "bReexpedicion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumeroFurgon": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaAviso": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dFechaArribo": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "sCveProcedencia": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveLineaConsolidadora": {
+            "type": "string",
+            "nullable": true
+          },
+          "iCveRecinto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "sNumPedido": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumTalonIn": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumCajaTrailerIn": {
+            "type": "string",
+            "nullable": true
+          },
+          "bFletePagadoAmericano": {
+            "type": "string",
+            "nullable": true
+          },
+          "iImporteFleteAmericano": {
+            "type": "number",
+            "format": "double"
+          },
+          "sMarcas": {
+            "type": "string",
+            "nullable": true
+          },
+          "ePesoBruto": {
+            "type": "string",
+            "nullable": true
+          },
+          "iPesoBruto": {
+            "type": "number",
+            "format": "double"
+          },
+          "ePesoNeto": {
+            "type": "string",
+            "nullable": true
+          },
+          "iPesoNeto": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sNumTalonOut": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumCajaTrailerOut": {
+            "type": "string",
+            "nullable": true
+          },
+          "bFletePagadoMexicano": {
+            "type": "string",
+            "nullable": true
+          },
+          "iImporteFleteMexicano": {
+            "type": "number",
+            "format": "double"
+          },
+          "sNumGuiaHouse": {
+            "type": "string",
+            "nullable": true
+          },
+          "sSellos1in": {
+            "type": "string",
+            "nullable": true
+          },
+          "sSellos2in": {
+            "type": "string",
+            "nullable": true
+          },
+          "sSellos3in": {
+            "type": "string",
+            "nullable": true
+          },
+          "sSellos1out": {
+            "type": "string",
+            "nullable": true
+          },
+          "sSellos2out": {
+            "type": "string",
+            "nullable": true
+          },
+          "sSellos3out": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaLlegadaMercancia": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dFechaCruce": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dFechaPago": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "eHacenFaltaDocumentos": {
+            "type": "string",
+            "nullable": true
+          },
+          "sComentariosGenerales": {
+            "type": "string",
+            "nullable": true
+          },
+          "sComentariosSolicitudImpuestos": {
+            "type": "string",
+            "nullable": true
+          },
+          "sComentariosFichaClasificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sDescVideoDigitalizado": {
+            "type": "string",
+            "nullable": true
+          },
+          "hContenidoVideoDigitalizado": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "sNombreArchivoVideo": {
+            "type": "string",
+            "nullable": true
+          },
+          "sTipoArchivoVideo": {
+            "type": "string",
+            "nullable": true
+          },
+          "iTamanioArchivoVideo": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "eMandarCorreoAutomatizado": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCuentasCorreoAutomatizadas": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveAduana": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumPatente": {
+            "type": "string",
+            "nullable": true
+          },
+          "iConsecutivoApoderado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "sNumPedimento": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveDocumento": {
+            "type": "string",
+            "nullable": true
+          },
+          "eCveRegimen": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveDestino": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveTransporteSalida": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveTransporteArribo": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveTransporteEntrada": {
+            "type": "string",
+            "nullable": true
+          },
+          "iTipoCambio": {
+            "type": "number",
+            "format": "double",
+            "nullable": true
+          },
+          "sNumEntradaRecintoFiscal": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaEntradaRecintoFiscal": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "sNumContenedor": {
+            "type": "string",
+            "nullable": true
+          },
+          "iCantidadBultosRecibidos": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "sDescripcionMercancia": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveBulto": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "bFaltantes": {
+            "type": "string",
+            "nullable": true
+          },
+          "bMercanciaDanada": {
+            "type": "string",
+            "nullable": true
+          },
+          "sDescImagenDigitalizada": {
+            "type": "string",
+            "nullable": true
+          },
+          "hContenidoImagenDigitalizada": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "sNombreArchivoImagen": {
+            "type": "string",
+            "nullable": true
+          },
+          "sTipoArchivoImagen": {
+            "type": "string",
+            "nullable": true
+          },
+          "iTamanioArchivoImagen": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "bReferenciaAuditada": {
+            "type": "string",
+            "nullable": true
+          },
+          "bReferenciaConciliada": {
+            "type": "string",
+            "nullable": true
+          },
+          "bModoAgrupamientoFichaClasificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "bModoOrdenamientoFichaClasificacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaIngreso": {
+            "type": "string",
+            "format": "date-time"
+          },
+          "sUsuarioIngreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "sIpingreso": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaActualizacion": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "sUsuarioActualizacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sIpactualizacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sReferenciaCliente": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaEntradaOriginal": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dFechaPresentacionOriginal": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dFechaEntradaBuque": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "sDescPedimentoDigitalizado": {
+            "type": "string",
+            "nullable": true
+          },
+          "hContenidoPedimentoDigitalizado": {
+            "type": "string",
+            "format": "byte",
+            "nullable": true
+          },
+          "sNombreArchivoPedimentoDigitalizado": {
+            "type": "string",
+            "nullable": true
+          },
+          "sTipoArchivoPedimentoDigitalizado": {
+            "type": "string",
+            "nullable": true
+          },
+          "iTamanioArchivoPedimentoDigitalizado": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "dFechaSolicitaTransporte": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "dFechaPosicionaTransporte": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "sCvePaisDestino": {
+            "type": "string",
+            "nullable": true
+          },
+          "bPedimentoValidadoFirmaElectronica": {
+            "type": "string",
+            "nullable": true
+          },
+          "iConsecutivoCertificadoBaseSagarpa": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "sCvePrevalidador": {
+            "type": "string",
+            "nullable": true
+          },
+          "sFirmaElectronica": {
+            "type": "string",
+            "nullable": true
+          },
+          "sRfcsociedad": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumeroInBondIn": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaVencimientoInBondIn": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "sAgenteAduanalAmericanoInBondIn": {
+            "type": "string",
+            "nullable": true
+          },
+          "sNumeroInBondOut": {
+            "type": "string",
+            "nullable": true
+          },
+          "dFechaVencimientoInBondOut": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
+          "eColorSemaforo": {
+            "type": "string",
+            "nullable": true
+          },
+          "iConsecutivoBuque": {
+            "type": "integer",
+            "format": "int64",
+            "nullable": true
+          },
+          "sCveCorresponsal": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveEmpleado": {
+            "type": "string",
+            "nullable": true
+          },
+          "iConsecutivoEdespacho": {
+            "type": "integer",
+            "format": "int32",
+            "nullable": true
+          },
+          "sCveEstatusEdespacho": {
+            "type": "string",
+            "nullable": true
+          },
+          "bIncluirPermisosPartidaAgrupacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "bIncluirIdenticadoresPartidaAgrupacion": {
+            "type": "string",
+            "nullable": true
+          },
+          "sCveAduanaEs": {
+            "type": "string",
+            "nullable": true
+          },
+          "bBaseGravableSolicitudImpuestos": {
+            "type": "string",
+            "nullable": true
+          },
+          "eTipoPeriodoConsolidado": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      },
+      "DocumentoReferencia": {
+        "type": "object",
+        "properties": {
+          "tipoDocumento": {
+            "type": "string",
+            "nullable": true
+          },
+          "nombre": {
+            "type": "string",
+            "nullable": true
+          },
+          "extension": {
+            "type": "string",
+            "nullable": true
+          },
+          "contenidoBase64": {
+            "type": "string",
+            "nullable": true
+          },
+          "contentType": {
+            "type": "string",
+            "nullable": true
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  }
+}

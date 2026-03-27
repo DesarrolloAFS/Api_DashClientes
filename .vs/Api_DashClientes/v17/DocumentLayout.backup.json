@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\controllers\\controladorcbtrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\controllers\\controladorcbtrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\data\\mysqldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\data\\mysqldbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\models\\documenoreferencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\models\\documenoreferencia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\models\\cbtrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\models\\cbtrafico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|c:\\users\\desarrollador\\source\\repos\\api_dashclientes\\api_dashclientes\\api_dashclientes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AAC1ED02-DEE9-4A42-B33A-10A236716B1C}|Api_DashClientes\\Api_DashClientes.csproj|solutionrelative:api_dashclientes\\api_dashclientes.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DocumenoReferencia.cs",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Models\\DocumenoReferencia.cs",
+              "RelativeDocumentMoniker": "Api_DashClientes\\Models\\DocumenoReferencia.cs",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Models\\DocumenoReferencia.cs",
+              "RelativeToolTip": "Api_DashClientes\\Models\\DocumenoReferencia.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T20:59:10.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ControladorCbTrafico.cs",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Controllers\\ControladorCbTrafico.cs",
+              "RelativeDocumentMoniker": "Api_DashClientes\\Controllers\\ControladorCbTrafico.cs",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Controllers\\ControladorCbTrafico.cs",
+              "RelativeToolTip": "Api_DashClientes\\Controllers\\ControladorCbTrafico.cs",
+              "ViewState": "AgIAAFgAAAAAAAAAAAAAwGIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:31:48.816Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MySqlDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Data\\MySqlDbContext.cs",
+              "RelativeDocumentMoniker": "Api_DashClientes\\Data\\MySqlDbContext.cs",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Data\\MySqlDbContext.cs",
+              "RelativeToolTip": "Api_DashClientes\\Data\\MySqlDbContext.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:30:39.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CbTrafico.cs",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Models\\CbTrafico.cs",
+              "RelativeDocumentMoniker": "Api_DashClientes\\Models\\CbTrafico.cs",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Models\\CbTrafico.cs",
+              "RelativeToolTip": "Api_DashClientes\\Models\\CbTrafico.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-27T14:29:58.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Api_DashClientes.csproj",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Api_DashClientes.csproj",
+              "RelativeDocumentMoniker": "Api_DashClientes\\Api_DashClientes.csproj",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Api_DashClientes.csproj",
+              "RelativeToolTip": "Api_DashClientes\\Api_DashClientes.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-25T18:12:52.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\appsettings.json",
+              "RelativeDocumentMoniker": "Api_DashClientes\\appsettings.json",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\appsettings.json",
+              "RelativeToolTip": "Api_DashClientes\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAByAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-25T18:01:05.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Program.cs",
+              "RelativeDocumentMoniker": "Api_DashClientes\\Program.cs",
+              "ToolTip": "C:\\Users\\Desarrollador\\source\\repos\\Api_DashClientes\\Api_DashClientes\\Program.cs",
+              "RelativeToolTip": "Api_DashClientes\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T18:45:31.945Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

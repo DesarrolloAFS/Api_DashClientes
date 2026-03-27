@@ -1,0 +1,75 @@
+[
+  {
+    "ContainingType": "Api_DashClientes.Controllers.ControladorCbTrafico",
+    "Method": "getTraficos",
+    "RelativePath": "api/ControladorCbTrafico",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "cveCliente",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Api_DashClientes.Models.CbTrafico, Api_DashClientes, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "Api_DashClientes.Controllers.ControladorCbTrafico",
+    "Method": "DescargarArchivo",
+    "RelativePath": "api/ControladorCbTrafico/descargar-archivo",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "referencia",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "nombreArchivo",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_DashClientes.Controllers.ControladorCbTrafico",
+    "Method": "GetDocs",
+    "RelativePath": "api/ControladorCbTrafico/obtener-documentos/{referencia}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "referencia",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.List\u00601[[Api_DashClientes.Models.DocumentoReferencia, Api_DashClientes, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

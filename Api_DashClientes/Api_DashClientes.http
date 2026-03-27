@@ -1,0 +1,6 @@
+@Api_DashClientes_HostAddress = http://localhost:5027
+
+GET {{Api_DashClientes_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
